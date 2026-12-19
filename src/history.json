@@ -1,0 +1,44 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "count": 140256,
+    "start": 1640995200000,
+    "until": 1767225600000,
+    "sha256": "8e91211785df94c7f3123c992183b7e3b963af155c9a17b97be62330ee4ce835"
+  },
+  {
+    "symbol": "ETHUSDT",
+    "count": 140256,
+    "start": 1640995200000,
+    "until": 1767225600000,
+    "sha256": "c1a949a0d2cf3722e4a042e64bd14d348d405bbb319e09a101e2fc68ba9cc529"
+  },
+  {
+    "symbol": "SOLUSDT",
+    "count": 140256,
+    "start": 1640995200000,
+    "until": 1767225600000,
+    "sha256": "03a41bddcac5f77b61eb9a49e6cbb532a18d7be2f1209afec0079307b8b07d00"
+  },
+  {
+    "symbol": "BNBUSDT",
+    "count": 140256,
+    "start": 1640995200000,
+    "until": 1767225600000,
+    "sha256": "aa2e8862937727e1a73abde73b37b50e0d4059e576e02bfb0b4a0a1ed0458fd6"
+  },
+  {
+    "symbol": "XRPUSDT",
+    "count": 140256,
+    "start": 1640995200000,
+    "until": 1767225600000,
+    "sha256": "b81a93a462ec948c451ea270be0dd36aa7cba94627bc5b78ebc51b7618310b76"
+  },
+  {
+    "symbol": "DOGEUSDT",
+    "count": 140256,
+    "start": 1640995200000,
+    "until": 1767225600000,
+    "sha256": "ab4dbe0558aaccb590e484341e492a652163ae2d28b71cdda6d339f57b8c906e"
+  }
+]

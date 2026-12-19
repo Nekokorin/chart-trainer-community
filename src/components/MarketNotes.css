@@ -1,0 +1,11 @@
+.market-notes { width:100%; padding:16px; overflow:auto; color:var(--text-1); overflow-wrap:anywhere; }
+.market-notes header { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.market-notes article,.market-guide { margin-top:18px; padding:16px; border-radius:12px; border:1px solid var(--border); background:var(--bg-1); }
+.market-notes p,.market-notes small { color:var(--text-2); line-height:1.7; white-space:pre-line; }
+.market-notes h3 {font-size:15px;margin:8px 0}
+.market-notes p {font-size:13px;margin:8px 0}
+.market-notes button,.study-switch button { border:1px solid var(--border); color:var(--accent); font-size:13px; font-weight:550; padding:6px 10px; border-radius:7px; background:var(--bg-1); cursor:pointer; }
+.market-notes button + button {margin-left:6px}
+.market-notes header button,.market-notes button:hover,.study-switch button[aria-pressed=true] { background:var(--accent-bg); border-color:var(--accent); }
+.study-switch { display:flex; align-items:center; gap:10px; padding:9px 16px; flex-wrap:wrap; color:var(--text-2); }
+.study-switch small { margin-left:auto; }

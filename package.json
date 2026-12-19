@@ -1,0 +1,37 @@
+{
+  "name": "chart-trainer-community",
+  "version": "1.0.0",
+  "description": "交易助手社区版 · K 线回放、模拟训练、笔记与复盘",
+  "private": true,
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "pack": "npm run build && node scripts/pack.cjs",
+    "test": "node scripts/test.cjs",
+    "start": "electron .",
+    "runtime": "node node_modules/electron/install.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "klinecharts": "^9.8.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@electron/asar": "^4.3.4",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "45.8.2",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.7.2",
+    "vite": "^8.4.4"
+  },
+  "author": "Nekokorin",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
